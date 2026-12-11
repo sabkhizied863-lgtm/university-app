@@ -1,0 +1,15 @@
+.contact {
+  width: min(760px, calc(100% - 40px));
+  margin: 20px auto;
+  padding: 24px;
+  box-sizing: border-box;
+  border: 1px solid #d8dde4;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(31, 41, 55, 0.12);
+}
+
+.contact a {
+  color: #3977cf;
+  font-weight: 700;
+}
